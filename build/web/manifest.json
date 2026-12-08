@@ -1,11 +1,11 @@
 {
-    "name": "test",
-    "short_name": "test",
+    "name": "Project Hub | Sync Pro",
+    "short_name": "Project Hub",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "Plan projects, coordinate teams, and deliver work with Project Hub by Sync Pro.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
